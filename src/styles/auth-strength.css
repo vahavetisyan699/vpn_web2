@@ -1,0 +1,25 @@
+.auth-strength {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-top: 6px;
+}
+.auth-strength__bars {
+  display: flex;
+  gap: 3px;
+  flex: 1;
+}
+.auth-strength__bar {
+  height: 4px;
+  flex: 1;
+  border-radius: var(--radius-full);
+  background: var(--bg-elevated);
+  transition: background var(--transition-base);
+}
+.auth-strength__label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 40px;
+  text-align: right;
+  transition: color var(--transition-base);
+}

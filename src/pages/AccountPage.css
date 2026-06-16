@@ -1,0 +1,104 @@
+.account-page { display: flex; flex-direction: column; gap: var(--spacing-lg); }
+
+.account-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+}
+.account-card__title { font-size: 1.0625rem; font-weight: 700; color: var(--text-primary); margin-bottom: var(--spacing-lg); }
+
+/* Profile */
+.account-profile { display: flex; align-items: center; gap: var(--spacing-xl); flex-wrap: wrap; }
+.account-profile__avatar {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+}
+.account-profile__info { flex: 1; }
+.account-profile__name  { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--text-primary); margin-bottom: 4px; }
+.account-profile__email { font-size: 0.9375rem; color: var(--text-secondary); margin-bottom: var(--spacing-sm); }
+.account-profile__badges { display: flex; gap: var(--spacing-sm); flex-wrap: wrap; }
+
+/* Grid */
+.account-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-lg); }
+@media (max-width: 640px) { .account-grid { grid-template-columns: 1fr; } }
+
+/* Subscription */
+.account-subscription { display: flex; flex-direction: column; gap: var(--spacing-md); }
+.account-sub__plan { display: flex; align-items: center; justify-content: space-between; padding: var(--spacing-md); background: var(--bg-elevated); border-radius: var(--radius-md); }
+.account-sub__plan-name  { display: block; font-size: 1rem; font-weight: 700; color: var(--text-primary); }
+.account-sub__plan-price { font-size: 0.875rem; color: var(--text-muted); }
+.account-sub__detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+.account-sub__detail:last-of-type { border-bottom: none; }
+.account-sub__detail strong { color: var(--text-primary); font-weight: 600; }
+.account-sub__actions { display: flex; gap: var(--spacing-sm); margin-top: var(--spacing-sm); }
+
+/* Bandwidth */
+.account-bandwidth { display: flex; flex-direction: column; gap: var(--spacing-md); }
+.account-bw__numbers { display: flex; align-items: baseline; gap: 4px; }
+.account-bw__used  { font-family: var(--font-display); font-size: 2rem; font-weight: 800; color: var(--text-primary); }
+.account-bw__total { font-size: 1rem; color: var(--text-muted); }
+.account-bw__bar-track {
+  height: 8px;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+.account-bw__bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--transition-slow);
+}
+.account-bw__note { font-size: 0.8125rem; color: var(--text-muted); }
+
+/* Devices */
+.account-devices__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--spacing-lg); }
+.account-devices__count  { font-size: 0.875rem; color: var(--text-muted); background: var(--bg-elevated); padding: 4px 12px; border-radius: var(--radius-full); }
+.account-devices__list { display: flex; flex-direction: column; gap: var(--spacing-sm); }
+.account-device {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-fast);
+}
+.account-device:hover { border-color: var(--border-default); }
+.account-device__icon { font-size: 1.5rem; flex-shrink: 0; }
+.account-device__info { flex: 1; min-width: 0; }
+.account-device__name { display: block; font-size: 0.9375rem; font-weight: 600; color: var(--text-primary); }
+.account-device__os   { font-size: 0.8125rem; color: var(--text-muted); }
+
+/* Modal form */
+.account-modal-form { display: flex; flex-direction: column; gap: var(--spacing-md); }
+.account-modal-form label { display: flex; flex-direction: column; gap: 6px; }
+.account-modal-form label span { font-size: 0.875rem; font-weight: 500; color: var(--text-secondary); }
+.account-modal-form input {
+  padding: 10px 14px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  font-family: var(--font-sans);
+  outline: none;
+}
+.account-modal-form input:focus { border-color: var(--color-primary); }

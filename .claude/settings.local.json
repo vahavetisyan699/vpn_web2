@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-react-app *)",
+      "Bash(npm install *)",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell(Rename-Item \"C:\\\\Users\\\\vahra\\\\OneDrive\\\\Desktop\\\\vpn_web\\\\src\\\\index.js\" \"index.jsx\")",
+      "Bash(git add *)"
+    ]
+  }
+}
